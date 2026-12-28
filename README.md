@@ -5,6 +5,42 @@ image: /assets/images/icon.png
 permalink: /
 ---
 
+<style>
+  #download-progress {
+    height: 20px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  #download-progress-fill {
+    height: 100%;
+    background: #2ea043;
+    transition: width 0.5s;
+  }
+</style>
+
+<div>
+  <strong>100 Downloads Milestone:</strong>
+  <div id="download-progress">
+    <div id="download-progress-fill"></div>
+  </div>
+  <div id="download-progress-text"></div>
+</div>
+
+<script>
+fetch("https://api.cfwidget.com/1892417")
+  .then(res => res.json())
+  .then(data => {
+    const downloads = data.downloads.total;
+    const progress = Math.min(downloads, 100);
+
+    document.getElementById("download-progress-fill").style.width = progress + "%";
+    document.getElementById("download-progress-text").textContent =
+      downloads + " / 100 downloads (" + progress + "%)";
+  });
+</script>
+
 <label><input type="checkbox" id="beta" autocomplete="off"> Show beta versions</label>
 
 <div id="releases"></div>
