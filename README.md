@@ -41,6 +41,8 @@ fetch("https://api.cfwidget.com/1892417")
   });
 </script>
 
+<br>
+
 <label><input type="checkbox" id="beta" autocomplete="off"> Show beta versions</label>
 
 <div id="releases"></div>
