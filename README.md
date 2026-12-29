@@ -5,30 +5,7 @@ image: /assets/images/icon.png
 permalink: /
 ---
 
-<style>
-  #download-progress {
-    height: 20px;
-    background: #ddd;
-    border-radius: 10px;
-    overflow: hidden;
-  }
-
-  #download-progress-fill {
-    width: 100%;
-    height: 100%;
-    background: #2ea043;
-  }
-</style>
-
-<div>
-  <strong>100 Downloads Milestone: ✓ Reached!</strong>
-  <div id="download-progress">
-    <div id="download-progress-fill"></div>
-  </div>
-  <div id="download-progress-text">
-    100 / 100 downloads (100%)
-  </div>
-</div>
+<strong>100 Downloads Milestone: ✓ Reached</strong>
 
 <br>
 
