@@ -14,44 +14,33 @@ permalink: /
   }
 
   #download-progress-fill {
+    width: 100%;
     height: 100%;
     background: #2ea043;
-    transition: width 0.5s;
   }
 </style>
 
 <div>
-  <strong>100 Downloads Milestone:</strong>
+  <strong>100 Downloads Milestone: ✓ Reached!</strong>
   <div id="download-progress">
     <div id="download-progress-fill"></div>
   </div>
-  <div id="download-progress-text"></div>
+  <div id="download-progress-text">
+    100 / 100 downloads (100%)
+  </div>
 </div>
-
-<script>
-fetch("https://api.cfwidget.com/1892417")
-  .then(res => res.json())
-  .then(data => {
-    const downloads = data.downloads.total;
-    const progress = Math.min(downloads, 100);
-
-    document.getElementById("download-progress-fill").style.width = progress + "%";
-    document.getElementById("download-progress-text").textContent =
-      downloads + " / 100 downloads (" + progress + "%)";
-  });
-</script>
 
 <br>
 
 <style>
-  #download-progress {
+  #download-progress-500 {
     height: 20px;
     background: #ddd;
     border-radius: 10px;
     overflow: hidden;
   }
 
-  #download-progress-fill {
+  #download-progress-fill-500 {
     height: 100%;
     background: #2ea043;
     transition: width 0.5s;
@@ -71,11 +60,11 @@ fetch("https://api.cfwidget.com/1892417")
   .then(res => res.json())
   .then(data => {
     const downloads = data.downloads.total;
-    const progress = Math.min(downloads, 500);
+    const progress = Math.min(downloads / 500 * 100, 100);
 
     document.getElementById("download-progress-fill-500").style.width = progress + "%";
     document.getElementById("download-progress-text-500").textContent =
-      downloads + " / 500 downloads (" + progress + "%)";
+      downloads + " / 500 downloads (" + progress.toFixed(1) + "%)";
   });
 </script>
 
