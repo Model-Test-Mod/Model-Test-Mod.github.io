@@ -7,8 +7,6 @@ permalink: /
 
 <strong>100 Downloads Milestone: ✓ Reached</strong>
 
-<br>
-
 <style>
   #download-progress-500 {
     height: 20px;
